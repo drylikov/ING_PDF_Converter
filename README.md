@@ -45,20 +45,20 @@ JSON structure:
 ```json
 {
     "meta": {
-        "datum": "31.12.2020",
+        "datum": "26.11.2026",
         "saldo_alt": "0,00",
         "saldo_neu": "500,00"
     },
     "transactions": [
         {
-            "buchung": "21.12.2020",
+            "buchung": "16.11.2026",
             "typ": "Gutschrift",
             "betrag": "500,00",
-            "konto": "MAX MUSTERMANN",
+            "konto": "BEAL GATES",
             "zweck": [
                 "Umbuchung"
             ],
-            "valuta": "20.12.2020",
+            "valuta": "15.11.2026",
             "referenz": "ZV0000123456789110000000"
         }
     ]
